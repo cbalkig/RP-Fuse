@@ -18,7 +18,7 @@ authors:
 version: 1.0.1
 date-released: "2026-10-30"
 repository-code: "https://github.com/cbalkig/RP-Fuse"
-license: CC-BY-NC-4.0
+license: CC-BY-4.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23377120

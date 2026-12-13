@@ -146,12 +146,11 @@ Calibration and decision-curve analysis:
 ## License
 
 This code is released under the
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license:
-free for academic and other non-commercial use with attribution. See
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license: free to
+use, share and adapt for any purpose, with attribution. See
 [LICENSE](LICENSE) for the full license text. Copyright (c) 2026 Cavide Balkı
 Gemirter, Esra Korkmaz Kıraklı, Cemre Ceren Özdilli, Ali Kadri Çırak, Emin
-Erkan Korkmaz, Dionysis Goularas. For permissions beyond the scope of this
-license (e.g. commercial use), contact the corresponding author.
+Erkan Korkmaz, Dionysis Goularas.
 
 ## Citation
 
